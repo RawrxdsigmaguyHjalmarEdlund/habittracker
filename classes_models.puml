@@ -1,0 +1,24 @@
+@startuml classes_models
+set namespaceSeparator none
+class "Habit" as models.Habit {
+  _checked : bool
+  _name : str
+  __init__(name: str, checked: bool)
+  check_in() -> None
+  get_checked() -> bool
+  get_name() -> str
+  set_checked(checked: bool) -> None
+  set_name(name: str) -> None
+}
+class "HabitManager" as models.HabitManager {
+  _filename : str
+  _habits : list[Habit]
+  __init__(filename: str)
+  add_habit(habit: Habit) -> None
+  clear_habits() -> None
+  get_habits() -> list[Habit]
+  load_habits() -> None
+  save_habits() -> None
+}
+models.HabitManager --> models.Habit : _habits
+@enduml
