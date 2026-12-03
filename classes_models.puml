@@ -2,10 +2,12 @@
 set namespaceSeparator none
 class "Habit" as models.Habit {
   _checked : bool
+  _count : int
   _name : str
-  __init__(name: str, checked: bool)
+  __init__(name: str, checked: bool, count)
   check_in() -> None
   get_checked() -> bool
+  get_count()
   get_name() -> str
   set_checked(checked: bool) -> None
   set_name(name: str) -> None

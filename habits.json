@@ -1,18 +1,22 @@
 [
   {
-    "name": "jorkingerminstering 67",
-    "checked": false
+    "name": "pirate token grind",
+    "checked": false,
+    "count": 0
   },
   {
-    "name": "kmskms",
-    "checked": false
+    "name": "jork",
+    "checked": false,
+    "count": 0
   },
   {
-    "name": "dkmkmsq",
-    "checked": false
+    "name": "op tcg frind",
+    "checked": false,
+    "count": 0
   },
   {
-    "name": "n hn",
-    "checked": false
+    "name": "cyberpunk tcg grind",
+    "checked": true,
+    "count": 1
   }
 ]

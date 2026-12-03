@@ -22,7 +22,7 @@ def main():
             else:
                 for i, habit in enumerate(habits, start=1):
                     status = "klar" if habit.get_checked() else "inte klar"
-                    print(f"{i}. {habit.get_name()} ({status})")
+                    print(f"{i}. {habit.get_name()} ({status}) {habit.get_count()}")
 
         elif choice == "2":
             name = input("Skriv en vana: ").strip()

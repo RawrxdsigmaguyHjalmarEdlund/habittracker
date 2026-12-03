@@ -2,9 +2,10 @@ import json
 
 
 class Habit:
-    def __init__(self, name: str, checked: bool = False):
+    def __init__(self, name: str, checked: bool = False, count = 0):
         self._name = name
         self._checked = checked
+        self._count = count
 
     def get_name(self) -> str:
         return self._name
@@ -20,7 +21,10 @@ class Habit:
 
     def check_in(self) -> None:
         self._checked = True
-
+        self._count += 1
+    
+    def get_count(self):
+        return self._count
 
 class HabitManager:
     def __init__(self, filename: str = "habits.json"):
@@ -38,7 +42,7 @@ class HabitManager:
 
     def save_habits(self) -> None:
         data = [
-            {"name": habit.get_name(), "checked": habit.get_checked()}
+            {"name": habit.get_name(), "checked": habit.get_checked(), "count": habit.get_count()}
             for habit in self._habits
         ]
         with open(self._filename, "w", encoding="utf-8") as file:
@@ -53,5 +57,5 @@ class HabitManager:
             return
 
         self._habits = [
-            Habit(item["name"], item.get("checked", False)) for item in data
+            Habit(item["name"], item.get("checked", False), item.get("count",)) for item in data
         ]
