@@ -1,27 +1,30 @@
-[
-  {
-    "name": "pirate token grind",
-    "checked": false,
-    "count": 0
-  },
-  {
-    "name": "jork",
-    "checked": false,
-    "count": 0
-  },
-  {
-    "name": "op tcg frind",
-    "checked": false,
-    "count": 0
-  },
-  {
-    "name": "cyberpunk tcg grind",
-    "checked": false,
-    "count": 1
-  },
-  {
-    "name": "rawr",
-    "checked": false,
-    "count": 0
-  }
-]
+{
+  "day_count": 8,
+  "habits": [
+    {
+      "name": "pirate token grind",
+      "checked": false,
+      "count": 0
+    },
+    {
+      "name": "jork",
+      "checked": false,
+      "count": 0
+    },
+    {
+      "name": "op tcg frind",
+      "checked": false,
+      "count": 0
+    },
+    {
+      "name": "cyberpunk tcg grind",
+      "checked": false,
+      "count": 1
+    },
+    {
+      "name": "rawr",
+      "checked": false,
+      "count": 0
+    }
+  ]
+}

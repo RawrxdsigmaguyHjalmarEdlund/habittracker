@@ -30,15 +30,24 @@ def nyvana():
 
 
 def nydag():
+    manager.nydag()
     for habit in manager.get_habits():
         habit.set_checked(False)
     manager.save_habits()
+    visa_dag.refresh()
     visa_vanor.refresh()
+
+
+@ui.refreshable
+def visa_dag():
+    ui.label(f"Dag: {manager.get_day_count()}")
+
 
 with ui.row().classes('items-center'):
     ui.button('Lägg till vana', on_click=nyvana)
     ui.button('Nästa dag ⏭️', on_click=nydag)
 
+visa_dag()
 visa_vanor()
 name_input = ui.input("Skriv en vana:")
 
