@@ -16,7 +16,12 @@
   },
   {
     "name": "cyberpunk tcg grind",
-    "checked": true,
+    "checked": false,
     "count": 1
+  },
+  {
+    "name": "rawr",
+    "checked": false,
+    "count": 0
   }
 ]
