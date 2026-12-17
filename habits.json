@@ -1,5 +1,5 @@
 {
-  "day_count": 8,
+  "day_count": 13,
   "habits": [
     {
       "name": "pirate token grind",
@@ -19,7 +19,7 @@
     {
       "name": "cyberpunk tcg grind",
       "checked": false,
-      "count": 1
+      "count": 0
     },
     {
       "name": "rawr",

@@ -26,6 +26,9 @@ class Habit:
     def get_count(self):
         return self._count
     
+    def set_count(self, count: int):
+        self._count = count
+    
 
 class HabitManager:
     def __init__(self, filename: str = "habits.json"):

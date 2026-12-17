@@ -14,7 +14,18 @@ def visa_vanor():
 
     for i, habit in enumerate(habits, start=1):
         status = "klar" if habit.get_checked() else "inte klar"
-        ui.label(f"{i}. {habit.get_name()} ({status}) {habit.get_count()}")
+        ui.label(f"{i}. {habit.get_name()} ({status})  🔥{habit.get_count()}🔥")
+
+        def checka_in(target_habit=habit):
+            if target_habit.get_checked():
+                ui.notify("Vanans är redan klar idag.", type="warning")
+                return
+
+            target_habit.check_in()
+            manager.save_habits()
+            visa_vanor.refresh()
+
+        ui.button('Cheka av ✅', on_click=checka_in)
 
 
 def nyvana():
@@ -31,6 +42,9 @@ def nyvana():
 
 def nydag():
     manager.nydag()
+    for habit in manager.get_habits():
+            if habit.get_checked() == False:
+                habit.set_count(0)
     for habit in manager.get_habits():
         habit.set_checked(False)
     manager.save_habits()
